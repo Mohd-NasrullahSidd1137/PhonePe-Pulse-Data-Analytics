@@ -8,19 +8,33 @@ An interactive Power BI dashboard project exploring India's digital payment tren
 
 PhonePe Pulse is a data analytics and visualization project developed to explore historical digital payment data across India. The project transforms raw datasets into meaningful insights through data cleaning, data modeling, DAX calculations, and interactive Power BI dashboards.
 
+---
+
 ## 🖥️ Dashboard Preview
 
 ### Project Introduction
-![PhonePe Pulse Introduction](Screenshot/intro.png)
+
+<p align="center">
+  <img src="Screenshot/intro.png" alt="PhonePe Pulse Project Introduction" width="100%">
+</p>
 
 ### Page 1 – Executive Overview
-![Executive Overview](Screenshot/page 1.PNG)
+
+<p align="center">
+  <img src="Screenshot/page%201.PNG" alt="Executive Overview Dashboard" width="100%">
+</p>
 
 ### Page 2 – Transaction Analysis
-![Transaction Analysis](Screenshot/page 2.PNG)
+
+<p align="center">
+  <img src="Screenshot/page%202.PNG" alt="Transaction Analysis Dashboard" width="100%">
+</p>
 
 ### Page 3 – Geographical Analysis
-![Geographical Analysis](Screenshot/page 3.PNG)
+
+<p align="center">
+  <img src="Screenshot/page%203.PNG" alt="Geographical Analysis Dashboard" width="100%">
+</p>
 
 ---
 
@@ -84,6 +98,8 @@ The six datasets include:
 - Converted columns to appropriate data types.
 - Prepared cleaned datasets for Power BI.
 
+---
+
 ## 📈 Key Project Objectives
 
 - Understand digital payment transaction patterns.
@@ -98,9 +114,13 @@ The six datasets include:
 
 Developed a three-page interactive Power BI dashboard to analyze historical PhonePe digital payment transactions, geographical performance, and user-related trends across India.
 
+---
+
 ## 👨‍💻 Author
 
 **Data Analytics Project – PhonePe Pulse**
+
+---
 
 ## ⚠️ Disclaimer
 
