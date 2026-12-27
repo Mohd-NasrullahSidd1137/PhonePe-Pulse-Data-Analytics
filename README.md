@@ -15,7 +15,7 @@ PhonePe Pulse is a data analytics and visualization project developed to explore
 ### Project Introduction
 
 <p align="center">
-  <img src="Screenshot/intro.png" alt="PhonePe Pulse Project Introduction" width="100%">
+  <img src="Screenshot/intro.PNG" alt="PhonePe Pulse Project Introduction" width="100%">
 </p>
 
 ### Page 1 – Executive Overview
